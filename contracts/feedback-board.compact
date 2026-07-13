@@ -1,0 +1,42 @@
+pragma language_version 0.23;
+
+import CompactStandardLibrary;
+
+export sealed ledger organizer: Bytes<32>;
+export sealed ledger maxFeedbacks: Uint<16>;
+export ledger feedbackHashes: Set<Bytes<32>>;
+export ledger disclosedFeedbacks: Set<Bytes<32>>;
+
+witness localSecret(): Bytes<32>;
+
+constructor (maxSize: Uint<16>) {
+    const _secret = localSecret();
+    const pubKey = getDappPublicKey(_secret);
+    organizer = disclose(pubKey);
+    assert(maxSize > 0, "Max feedbacks must be greater than zero");
+    maxFeedbacks = disclose(maxSize);
+}
+
+export circuit submitFeedback(contentHash: Bytes<32>): [] {
+    const _secret = localSecret();
+    const pubKey = getDappPublicKey(_secret);
+
+    assert(feedbackHashes.size() < maxFeedbacks, "Feedback board is full");
+    assert(!feedbackHashes.member(disclose(contentHash)), "This feedback hash already exists");
+
+    feedbackHashes.insert(disclose(contentHash));
+}
+
+export circuit discloseAuthorship(contentHash: Bytes<32>): [] {
+    const _secret = localSecret();
+    const pubKey = getDappPublicKey(_secret);
+
+    assert(feedbackHashes.member(disclose(contentHash)), "Feedback not found");
+    assert(!disclosedFeedbacks.member(disclose(contentHash)), "Already disclosed");
+
+    disclosedFeedbacks.insert(disclose(contentHash));
+}
+
+circuit getDappPublicKey(_secret: Bytes<32>): Bytes<32> {
+    return persistentHash<Vector<2, Bytes<32>>>([pad(32, "whisperboard:pk:"), _secret]);
+}

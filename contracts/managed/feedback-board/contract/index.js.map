@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "file": "index.js",
+  "sourceRoot": "../../../../",
+  "sources": ["contracts/feedback-board.compact", "compiler/standard-library.compact"],
+  "names": [],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;EAWA;;;;;;;;;;;;;MAQA,AAAA,cAQC;;;;;cAR6B,aAAsB;;;;;;;;;;;;;;;;;;yCAAtB,aAAsB;;;;;;;;;gDAAtB,aAAsB;;;OAQnD;MAED,AAAA,kBAQC;;;;;cARiC,aAAsB;;;;;;;;;;;;;;;;;;yCAAtB,aAAsB;;;;;;;;;oDAAtB,aAAsB;;;OAQvD;;;;;;;;;;GApBA;EAND;;;;;UAAa,SAAiB;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;IAP9B;;;;;;;;;yEAA0C;IAC1C;;;;;;;;;yEAA4C;IAC5C;;;;;;;;;;yEAA6C;IAC7C;;;;;;;;;;yEAAiD;UAKvC,SAAuB;UACvB,QAAkC,4BAAR,SAAO;IACvC;;;;;;;2HAAqB,QAAM;;yEAAlB;4BACF,SAAO;;IACd;;;;;;;2HAAwB,SAAO;;yEAAnB;;;;;;;GACf;ECjBD,AAAA,kBAAA;oEAAA;;;EDSA,AAAA,cAAiC;;0DAAjC,WAAiC;;;;;;;;;;;;;;GAAA;EAUjC,AAAA,iBAQC,4BAR6B,aAAsB;UAC1C,SAAuB;UACvB,QAAkC,4BAAR,SAAO;QAEhC,GAAoC;2DAApC;;;;;;;;;;;;gIAAc;6BAAd,GAAoC;;qDAAZ;;;;;;;;;;;0HAAY;;qDACnC;;;;;;;;;;;4KAA+B,aAAW;;;;0HAA5B;;IAEtB;;;;;;;;;;2HAA+B,aAAW;;;;;wEAA5B;;GACjB;EAED,AAAA,qBAQC,4BARiC,aAAsB;UAC9C,SAAuB;UACvB,QAAkC,4BAAR,SAAO;oDAEhC;;;;;;;;;;;2KAA+B,aAAW;;;;yHAA5B;;qDACb;;;;;;;;;;;4KAAmC,aAAW;;;;0HAA5B;;IAE1B;;;;;;;;;;2HAAmC,aAAW;;;;;wEAA5B;;GACrB;EAED,AAAA,mBAEC,CAFwB,SAAkB;;mCACmC,SAAO;GACpF;;;;;;;;;;;;;;;;IArCD;qCAAA;;;;;;;;;;;0GAA0C;KAAA;IAC1C;qCAAA;;;;;;;;;;;0GAA4C;KAAA;IAC5C;;;;;uCAAA;;;;;;;;;;;;;;;;4GAA6C;;;;;;uCAA7C;;;;;;;;;;;;4GAA6C;;;;;;;;;;;;;;uCAA7C;;;;;;;;;;;;;;;4GAA6C;;;;;;;;;KAAA;IAC7C;;;;;uCAAA;;;;;;;;;;;;;;;;4GAAiD;;;;;;uCAAjD;;;;;;;;;;;;4GAAiD;;;;;;;;;;;;;;uCAAjD;;;;;;;;;;;;;;;4GAAiD;;;;;;;;;KAAA;;;;;;;;;;"
+}
