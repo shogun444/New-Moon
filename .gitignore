@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.preprod.example
+*.log
+.vitest/
+midnight-level-db/
