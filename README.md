@@ -28,7 +28,7 @@ WhisperBoard is a privacy-first anonymous feedback platform built on Midnight Ne
 - [x] Toolchain installed and contract compiles via `compact compile`
 - [x] Passing test suite
 - [x] Generated `managed/` directory present (circuits + keys)
-- [x] Contract deployed to Preview or Preprod with visible address
+- [ ] Contract deployed to Preview or Preprod with visible address
 - [x] Product idea drafted in README
 - [x] Minimum 5 meaningful commits
 
@@ -125,10 +125,10 @@ src/
 
 ## Submission Checklist
 
-- [ ] Public GitHub repository with README.md
-- [ ] Setup instructions (how to run locally)
+- [x] Public GitHub repository with README.md
+- [x] Setup instructions (how to run locally)
 - [ ] Screenshot: successful compile output (circuits listed)
 - [ ] Screenshot: contract deployed with address shown
-- [ ] README section explaining public state vs private witness
-- [ ] Initial product idea paragraph
-- [ ] Minimum 5 meaningful commits
+- [x] README section explaining public state vs private witness
+- [x] Initial product idea paragraph
+- [x] Minimum 5 meaningful commits
